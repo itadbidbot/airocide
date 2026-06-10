@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Airocide Partner Portal</title>
+    <meta
+      name="description"
+      content="A premium partner portal prototype for dealer growth, training, resources, and support."
+    />
+    <link rel="icon" type="image/png" href="./assets/images/cropped-airocide-favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <header class="site-header">
+        <a class="brand" href="#top" aria-label="Airocide Partner Portal home">
+          <img
+            src="./assets/images/AS-Logo-with-Tagline-Transparent-Cropped.png"
+            alt="Airocide Systems"
+          />
+        </a>
+
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="#dashboard">Dashboard</a>
+          <a href="#products">Products</a>
+          <a href="#industries">Industries</a>
+          <a href="#resources">Resources</a>
+          <a href="#support">Support</a>
+        </nav>
+
+        <div class="header-actions">
+          <button class="ghost-button">Search</button>
+          <button class="solid-button">Dealer Login</button>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="hero-copy">
+            <p class="eyebrow">Dealer Enablement Platform</p>
+            <h1>Your partner hub for cleaner air, smarter selling, and stronger retention.</h1>
+            <p class="hero-text">
+              Built to help Airocide dealers discover the latest resources, master product lines,
+              support existing installations, and drive upsell opportunities across healthcare,
+              education, food, commercial, data center, and specialty environments.
+            </p>
+            <div class="hero-actions">
+              <a class="solid-button" href="#dashboard">Enter Dashboard</a>
+              <a class="ghost-button ghost-button-light" href="#resources">Explore Resources</a>
+            </div>
+            <ul class="hero-metrics" aria-label="Portal value points">
+              <li>
+                <strong>20+</strong>
+                <span>technical documents and case studies ready to feature</span>
+              </li>
+              <li>
+                <strong>8</strong>
+                <span>industry pathways for targeted cross-sell storytelling</span>
+              </li>
+              <li>
+                <strong>1</strong>
+                <span>central destination for training, updates, and support</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="hero-media">
+            <div class="hero-card hero-card-primary">
+              <img src="./assets/images/airocide-healthcare-2-hero-.webp" alt="Healthcare setting" />
+              <div class="hero-card-content">
+                <span>Featured Vertical</span>
+                <strong>Healthcare</strong>
+                <p>Clinical-grade education, case studies, manuals, and product guidance.</p>
+              </div>
+            </div>
+            <div class="hero-card hero-card-secondary">
+              <img src="./assets/images/airocide-datacenter-hero.webp" alt="Data center" />
+              <div class="hero-card-content">
+                <span>High-Growth Opportunity</span>
+                <strong>Data Centers</strong>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="trust-band">
+          <p>Designed to become the digital home for dealer training, support, and cross-sell growth.</p>
+          <div class="pill-row">
+            <span>Latest Research</span>
+            <span>Technical Manuals</span>
+            <span>Product Launches</span>
+            <span>Industry Case Studies</span>
+            <span>Marketing Assets</span>
+          </div>
+        </section>
+
+        <section class="dashboard-section" id="dashboard">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Portal Dashboard</p>
+              <h2>A modern starting point for every dealer journey.</h2>
+            </div>
+            <p>
+              The dashboard is built to feel active and useful right away, with featured product
+              lines, new resources, quick support access, and smart pathways into related
+              industries.
+            </p>
+          </div>
+
+          <div class="dashboard-grid">
+            <article class="dashboard-card spotlight-card">
+              <div class="spotlight-banner">Featured launch</div>
+              <h3>What’s New This Month</h3>
+              <p>
+                Surface the newest spec sheets, latest case studies, and research-backed product
+                updates so dealers have a reason to come back.
+              </p>
+              <div class="mini-links">
+                <a href="./assets/docs/Airocide-Systems-Helo-F1-Spec-Sheet.pdf" target="_blank" rel="noreferrer">Helo F1 spec sheet</a>
+                <a href="./assets/docs/Airocide-Systems-Products-Overview.pdf" target="_blank" rel="noreferrer">Products overview</a>
+              </div>
+            </article>
+
+            <article class="dashboard-card icon-card">
+              <h3>Training Center</h3>
+              <p>Product education, onboarding videos, objection handling, and vertical-specific sales talk tracks.</p>
+              <span class="card-foot">Video library placeholder with featured playlists</span>
+            </article>
+
+            <article class="dashboard-card icon-card">
+              <h3>Support Desk</h3>
+              <p>Manuals, specs, maintenance kits, and fast links to technical help and replacement materials.</p>
+              <span class="card-foot">Manuals, filters, lamps, support routing</span>
+            </article>
+
+            <article class="dashboard-card stat-card">
+              <h3>Featured Assets</h3>
+              <ul>
+                <li>Commercial building case study</li>
+                <li>Mobile pharmacy case study</li>
+                <li>School / Fighter Flex proof point</li>
+              </ul>
+            </article>
+          </div>
+        </section>
+
+        <section class="products-section" id="products">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Product Hubs</p>
+              <h2>Organized to support discovery, training, and expansion.</h2>
+            </div>
+            <p>
+              Product pages should let dealers quickly understand what to sell, where it fits, and
+              which assets prove the value.
+            </p>
+          </div>
+
+          <div class="product-grid">
+            <article class="product-card">
+              <img src="./assets/images/airocide-product-ACSFG100@3x.webp" alt="Airocide ACS FG 100 product" />
+              <div class="product-copy">
+                <p class="tag">Core System</p>
+                <h3>Airocide Systems</h3>
+                <p>Ideal for flagship product storytelling, specs, vertical use cases, and cross-sell recommendations.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./assets/images/airocide-fighterflex-mini.webp" alt="Fighter Flex Mini" />
+              <div class="product-copy">
+                <p class="tag">HVAC / Retrofit</p>
+                <h3>Fighter Flex</h3>
+                <p>Perfect for install-focused support, education, maintenance, and school/commercial applications.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./assets/images/airocide-mobile-large.webp" alt="Airocide mobile unit" />
+              <div class="product-copy">
+                <p class="tag">Portable Solution</p>
+                <h3>Mobile Units</h3>
+                <p>Strong showcase for healthcare, emergency response, and spaces that need rapid deployment.</p>
+              </div>
+            </article>
+
+            <article class="product-card">
+              <img src="./assets/images/airocide-product-HD1200@3x.webp" alt="Industrial product" />
+              <div class="product-copy">
+                <p class="tag">Industrial</p>
+                <h3>HD / Titan</h3>
+                <p>Supports high-capacity environments and creates a strong enterprise-grade expansion story.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="industries-section" id="industries">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Industry Pathways</p>
+              <h2>Vertical-specific experiences that make the portal feel consultative.</h2>
+            </div>
+            <p>
+              Each industry hub should connect pain points, recommended products, case studies,
+              manuals, and training so dealers can move from interest to action fast.
+            </p>
+          </div>
+
+          <div class="industry-grid">
+            <article class="industry-card industry-card-large">
+              <img src="./assets/images/airocide-healthcare-2-hero-.webp" alt="Healthcare" />
+              <div class="industry-overlay">
+                <p class="tag">Healthcare</p>
+                <h3>Clinical trust, technical clarity, and a strong proof library.</h3>
+              </div>
+            </article>
+
+            <article class="industry-card">
+              <img src="./assets/images/hero-industry-food-dist@2x-scaled-1.jpg" alt="Food distribution" />
+              <div class="industry-overlay">
+                <p class="tag">Food & Floral</p>
+                <h3>Reduce spoilage and extend freshness</h3>
+              </div>
+            </article>
+
+            <article class="industry-card">
+              <img src="./assets/images/airocide-properties-hero.webp" alt="Commercial properties" />
+              <div class="industry-overlay">
+                <p class="tag">Commercial Buildings</p>
+                <h3>Position indoor air quality as an operating advantage</h3>
+              </div>
+            </article>
+
+            <article class="industry-card">
+              <img src="./assets/images/airocide-datacenter-hero.webp" alt="Data centers" />
+              <div class="industry-overlay">
+                <p class="tag">Data Centers</p>
+                <h3>Protect uptime in high-value environments</h3>
+              </div>
+            </article>
+
+            <article class="industry-card">
+              <img src="./assets/images/airocide-cannabis-hero.webp" alt="Cannabis" />
+              <div class="industry-overlay">
+                <p class="tag">Cannabis</p>
+                <h3>Protect crop quality and support compliance</h3>
+              </div>
+            </article>
+
+            <article class="industry-card">
+              <img src="./assets/images/airocide-wine-hero.webp" alt="Wine and beverage" />
+              <div class="industry-overlay">
+                <p class="tag">Wine & Beverage</p>
+                <h3>Bring brand-safe air quality into production spaces</h3>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="resources-section" id="resources">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Resource Library</p>
+              <h2>Real assets, clean organization, and a reason to return.</h2>
+            </div>
+            <p>
+              This is where the portal stops feeling like a concept and starts feeling useful:
+              featured downloads, manuals, case studies, and product overviews tied to real dealer
+              workflows.
+            </p>
+          </div>
+
+          <div class="filter-bar">
+            <button class="filter-chip active" data-filter="all">All</button>
+            <button class="filter-chip" data-filter="case-study">Case Studies</button>
+            <button class="filter-chip" data-filter="spec-sheet">Spec Sheets</button>
+            <button class="filter-chip" data-filter="manual">Manuals</button>
+          </div>
+
+          <div class="resource-grid">
+            <a class="resource-card" data-kind="case-study" href="./assets/docs/Airocide_Commercial_Building_Case_Study.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Case Study</span>
+              <h3>Commercial Buildings</h3>
+              <p>Ideal for real estate, facilities, and property-management conversations.</p>
+            </a>
+
+            <a class="resource-card" data-kind="case-study" href="./assets/docs/Airocide_Mobile_Pharmacy_Case_Study.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Case Study</span>
+              <h3>Mobile Pharmacy</h3>
+              <p>Strong proof point for healthcare deployment and portable solution storytelling.</p>
+            </a>
+
+            <a class="resource-card" data-kind="case-study" href="./assets/docs/Airocide-Cannabis_Botrytis_Case_Study.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Case Study</span>
+              <h3>Cannabis / Botrytis</h3>
+              <p>Supports crop protection conversations and compliance-focused sales paths.</p>
+            </a>
+
+            <a class="resource-card" data-kind="case-study" href="./assets/docs/Airocide-Fighter_Flex_Case_Study-School.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Case Study</span>
+              <h3>Fighter Flex in Schools</h3>
+              <p>High-impact resource for education and public-health messaging.</p>
+            </a>
+
+            <a class="resource-card" data-kind="spec-sheet" href="./assets/docs/Airocide-Systems-Helo-F1-Spec-Sheet.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Spec Sheet</span>
+              <h3>Helo F1</h3>
+              <p>Quick-access technical resource for product fit and specification review.</p>
+            </a>
+
+            <a class="resource-card" data-kind="manual" href="./assets/docs/Airocide-Systems-HD-1200-User-Manual.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">User Manual</span>
+              <h3>HD-1200 Manual</h3>
+              <p>Operational support content that makes the portal useful after the sale.</p>
+            </a>
+
+            <a class="resource-card" data-kind="spec-sheet" href="./assets/docs/Airocide-Systems-Products-Overview.pdf" target="_blank" rel="noreferrer">
+              <span class="resource-type">Overview</span>
+              <h3>Product Portfolio</h3>
+              <p>A simple entry point for product-line discovery and cross-sell planning.</p>
+            </a>
+
+            <article class="resource-card placeholder-card" data-kind="manual">
+              <span class="resource-type">Video Placeholder</span>
+              <h3>Featured Training Series</h3>
+              <p>Use this card for onboarding, installation walkthroughs, sales certification, or vertical-specific tutorials.</p>
+            </article>
+          </div>
+        </section>
+
+        <section class="support-section" id="support">
+          <div class="section-heading">
+            <div>
+              <p class="eyebrow">Support Center</p>
+              <h2>Make the portal feel practical, not just polished.</h2>
+            </div>
+            <p>
+              Support content is where dealers start to rely on the portal. This should centralize
+              manuals, specs, replacement assets, FAQs, and escalation paths.
+            </p>
+          </div>
+
+          <div class="support-layout">
+            <div class="support-panel">
+              <h3>Support priorities</h3>
+              <ul class="support-list">
+                <li>Quick links to current manuals and spec sheets</li>
+                <li>Frequently asked questions by product and vertical</li>
+                <li>Maintenance assets like lamps, filters, and replacement kits</li>
+                <li>Fast routing to sales support or technical support</li>
+              </ul>
+            </div>
+
+            <div class="support-panel">
+              <h3>Suggested FAQ themes</h3>
+              <div class="faq-grid">
+                <span>How products work</span>
+                <span>Installation basics</span>
+                <span>Maintenance cycles</span>
+                <span>Replacement parts</span>
+                <span>Industry fit</span>
+                <span>Technical specs</span>
+              </div>
+            </div>
+
+            <div class="support-panel support-form-panel">
+              <h3>Contact support</h3>
+              <form class="support-form">
+                <label>
+                  Name
+                  <input type="text" placeholder="Dealer contact" />
+                </label>
+                <label>
+                  Company
+                  <input type="text" placeholder="Partner organization" />
+                </label>
+                <label>
+                  Topic
+                  <select>
+                    <option>Technical support</option>
+                    <option>Sales support</option>
+                    <option>Asset request</option>
+                    <option>Training request</option>
+                  </select>
+                </label>
+                <label>
+                  Message
+                  <textarea rows="4" placeholder="How can we help?"></textarea>
+                </label>
+                <button type="button" class="solid-button">Submit Request</button>
+              </form>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div>
+          <strong>Airocide Partner Portal</strong>
+          <p>Prototype built for fast design validation, dealer enablement, and Monday presentation impact.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#products">Products</a>
+          <a href="#industries">Industries</a>
+          <a href="#resources">Resources</a>
+          <a href="#support">Support</a>
+        </div>
+      </footer>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
